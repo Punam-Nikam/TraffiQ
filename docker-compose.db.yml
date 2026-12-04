@@ -1,0 +1,14 @@
+# PostgreSQL only (your existing docker-compose.yml / MediaMTX container are untouched)
+services:
+  postgres:
+    image: postgres:16
+    container_name: traffiq-postgres
+    environment:
+      POSTGRES_USER: traffiq
+      POSTGRES_PASSWORD: traffiq
+      POSTGRES_DB: traffiq
+    ports: ["5433:5432"]
+    volumes: [traffiq_pgdata:/var/lib/postgresql/data]
+    restart: unless-stopped
+volumes:
+  traffiq_pgdata:

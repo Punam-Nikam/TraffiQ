@@ -1,0 +1,34 @@
+# secrets and local config
+.env
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# node
+node_modules/
+frontend/dist/
+
+# runtime output (frames, vehicle crops, logs)
+outputs/
+*.log
+
+# big binaries and videos (add your own sample video locally)
+ffmpeg/
+videos/*
+!videos/.gitkeep
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# model weights (keep the small YOLO nano model so the repo runs)
+*.pt
+!yolo11n.pt
+
+# OS and editor
+Thumbs.db
+.DS_Store
+.vscode/

@@ -1,0 +1,9 @@
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+python-multipart
+python-dotenv
+psycopg2-binary
+opencv-python
+numpy
+ultralytics
+lapx
