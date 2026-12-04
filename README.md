@@ -2,10 +2,6 @@
 
 Live video → AI detection, tracking and colour classification → PostgreSQL → live React dashboard.
 
-# TraffiQ: Real-Time Vehicle Analytics Pipeline
-
-**Live video in, traffic intelligence out.** TraffiQ ingests a live RTSP stream, detects and tracks vehicles, classifies their colour, counts each vehicle exactly once as it crosses a virtual line, stores every event in PostgreSQL, and shows it all on a live web dashboard.
-
 `RTSP (MediaMTX)` → `YOLO detection` → `ByteTrack tracking` → `Colour classifier` → `Line-crossing count` → `PostgreSQL` → `FastAPI` → `React dashboard`
 
 ---
